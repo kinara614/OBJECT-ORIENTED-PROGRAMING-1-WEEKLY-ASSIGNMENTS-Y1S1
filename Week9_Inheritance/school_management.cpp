@@ -5,7 +5,7 @@
  * A school wants a system to manage different types of users. The
  * system uses inheritance to reduce repetition of code.
  *
- * Author: [Your Name]
+ * Author: [VICTOR NDUNGU]
  */
 
 #include <iostream>
